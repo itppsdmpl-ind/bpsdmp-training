@@ -5,8 +5,8 @@ use Illuminate\Http\Request;
 
 // Route dasar
 Route::get('/', function () {
-    return view('training');
-})->name('training.index');
+    return view('landing');
+})->name('landing.index');
 
 Route::post('/training/register', function (Request $request) {
     $data = $request->validate([
